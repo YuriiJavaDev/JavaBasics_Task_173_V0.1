@@ -10,7 +10,7 @@ public class Solution {
      * @param currentScore the score to display
      */
     public static void displayPositiveScore(int currentScore) {
-        if (currentScore <= 0) {
+        if (currentScore < 0) {
             throw new IllegalArgumentException("Cannot display negative score! The number is negative.");
         }
         System.out.println("Current score: " + currentScore);

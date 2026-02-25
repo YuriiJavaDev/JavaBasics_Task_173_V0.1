@@ -14,7 +14,7 @@ This project demonstrates how to manually throw exceptions in Java using the `th
 - Java 8+
 
 ## 🏗️ Implementation Details
-If the condition `currentScore <= 0` is met, the program explicitly throws a new `IllegalArgumentException`. The `main` method catches the error and prints the exception's message to the console.
+If the condition `currentScore < 0` is met, the program explicitly throws a new `IllegalArgumentException`. The `main` method catches the error and prints the exception's message to the console.
 
 ## 📋 Expected result
 ```text
@@ -36,7 +36,7 @@ package com.yurii.pavlenko;
 public class Solution {
 
     public static void displayPositiveScore(int currentScore) {
-        if (currentScore <= 0) {
+        if (currentScore < 0) {
             throw new IllegalArgumentException("Cannot display negative score! The number is negative.");
         }
         System.out.println("Current score: " + currentScore);
